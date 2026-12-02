@@ -52,10 +52,9 @@ const PROJECTS = [
     summary: "Unity Android products developed with a distributed team, from the client to the cloud back end.",
     did: [
       "UI, game logic and animation implementation in Unity",
-      "Server-side logic in Azure Function Apps (C#): secure verification, authentication and leaderboards",
-      "Azure DevOps integration for builds and delivery"
+      "Server-side logic in Azure Function Apps (C#): secure verification, authentication and leaderboards"
     ],
-    tags: ["Unity", "Android", "Azure Functions", "Azure DevOps"],
+    tags: ["Unity", "Android", "Azure Functions"],
     video: "", image: "", links: []
   },
   {
